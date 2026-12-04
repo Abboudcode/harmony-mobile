@@ -1,0 +1,37 @@
+{
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "android": {
+        "buildType": "apk"
+      },
+      "distribution": "internal",
+      "channel": "preview"
+    },
+    "production": {
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "autoIncrement": true,
+      "channel": "production"
+    }
+  },
+  "cli": {
+    "appVersionSource": "remote",
+    "version": ">= 12.0.0"
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleTeamId": "3HQ6R7A7J6",
+        "ascApiKeyPath": "../credentials/AuthKey_B78FQZ5DSK.p8",
+        "ascApiKeyId": "B78FQZ5DSK",
+        "ascApiKeyIssuerId": "51984b8f-19ed-4157-9d2e-68f4f0f751be",
+        "ascAppId": "6837839005"
+      }
+    }
+  }
+}

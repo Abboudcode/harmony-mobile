@@ -1,0 +1,185 @@
+{
+  "branchId": "01a1ccf3-b8d9-735e-967d-6ce3e7957ead",
+  "assets": {
+    "51uuCjGTCU4sQ2DlvYncpMxrjzNUU-DxroGC4-znlNA": {
+      "fileSHA256": "CKnVtRPPlH4i7egemoQ72Nd2OmNETNIUhL_edmLMZUM",
+      "bundleKey": "3f78af31cca60105799838a1a7a59fbd",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "51uuCjGTCU4sQ2DlvYncpMxrjzNUU-DxroGC4-znlNA"
+    },
+    "Tz7HDL7tVs8yUP1CqStYSbcz6mUPIuXtgRwpbwTGixk": {
+      "fileSHA256": "FvkimFh7qytGm8E8DfxtXRcbyhC60MkFOtFrwCO_cX0",
+      "bundleKey": "31b5ffea3daddc69dd01a1f3d6cf63c5",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "Tz7HDL7tVs8yUP1CqStYSbcz6mUPIuXtgRwpbwTGixk"
+    },
+    "aCX8j_wkGaOOBHOkuIXWbhH6yhyVsMMwlFutnxbhmeg": {
+      "fileSHA256": "pcrrTTlcXjLx1aMKyzgq68Zk8brf0UkxmQfyIV5OPiY",
+      "bundleKey": "140c53a7643ea949007aa9a282153849",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "aCX8j_wkGaOOBHOkuIXWbhH6yhyVsMMwlFutnxbhmeg"
+    },
+    "9txakBJI25J_9RlUOUEgOsFwzThQSwT905I6GoKt6h4": {
+      "fileSHA256": "AriOrZGt5XENfKGO20Omllpx2TcywG8pDMB6bdJJ6Yc",
+      "bundleKey": "ca4b48e04dc1ce10bfbddb262c8b835f",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "9txakBJI25J_9RlUOUEgOsFwzThQSwT905I6GoKt6h4"
+    },
+    "zWHJhD8L0fwRUMyESxwM_1yU_l7AMQ7rqrWTKS3AS3E": {
+      "fileSHA256": "lNq58dWxPqB2nRJKLaDQJDPzuZ1t6loHwERqdxWBAMA",
+      "bundleKey": "b49ae8ab2dbccb02c4d11caaacf09eab",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "zWHJhD8L0fwRUMyESxwM_1yU_l7AMQ7rqrWTKS3AS3E"
+    },
+    "Xfli-kf1XRINO0tWNFXg4Sea2u1s13cQads6HuCyEtY": {
+      "fileSHA256": "qljzPyOaD7AvXHpsRcBD16msmgkzNYBmlOzW1O3A1qg",
+      "bundleKey": "b06871f281fee6b241d60582ae9369b9",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "Xfli-kf1XRINO0tWNFXg4Sea2u1s13cQads6HuCyEtY"
+    },
+    "-ztrlgOVBau3MVd5snzhMTpofNDcyq025Cu3BjmxlaU": {
+      "fileSHA256": "xlG4pn0xkyBvYiw8Ow-8pKLycnEIxCErUsHiouhMmzE",
+      "bundleKey": "1f77739ca9ff2188b539c36f30ffa2be",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "-ztrlgOVBau3MVd5snzhMTpofNDcyq025Cu3BjmxlaU"
+    },
+    "1oTh0vE-guosYvK5OjlH1Z99_PPyqhIVn90ThgK_DpA": {
+      "fileSHA256": "PQavHzHNg6znomWgFLj7Xe4Vdw7KyPelVVUZDmJ-A8I",
+      "bundleKey": "605ed7926cf39a2ad5ec2d1f9d391d3d",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "1oTh0vE-guosYvK5OjlH1Z99_PPyqhIVn90ThgK_DpA"
+    },
+    "YNS6DXVAmeiUgSmdlbFc_fCAZaujkelyOX2Rghtfn84": {
+      "fileSHA256": "BvTQCSPqJGl99d8LkphBdZkdi9JXdqAtUxu0AeOT7EI",
+      "bundleKey": "3b89dd103490708d19a95adcae52210e",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "YNS6DXVAmeiUgSmdlbFc_fCAZaujkelyOX2Rghtfn84"
+    },
+    "xFiD5BuX0evqTtkginUlDq-Qyr5jbYqHZrr8KXuzihY": {
+      "fileSHA256": "ZPn7YjaB8RImHpovl4JngkOfOSXeqPRKV9Hk25W6bP0",
+      "bundleKey": "370dd5af19f8364907b6e2c41f45dbbf",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "xFiD5BuX0evqTtkginUlDq-Qyr5jbYqHZrr8KXuzihY"
+    },
+    "0wwPq6qruQ2LX-si7xoKmHIaJNFZ5RYHFpDZWGmKSjU": {
+      "fileSHA256": "MfCZwT9uS6BfG0cb8XDLVJMklHQiKRc3LePKXPKeaho",
+      "bundleKey": "adec7d6f310bc577f05e8fe06a5daccf",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "0wwPq6qruQ2LX-si7xoKmHIaJNFZ5RYHFpDZWGmKSjU"
+    },
+    "CVIcmCaZQuDeBZ8MzAr5YdjwhCQYp4XnI-yT38tQYAs": {
+      "fileSHA256": "vIRLWwLT862rtRTeTgwCCCUtMSNBO9A_Yof6RGrO6Fk",
+      "bundleKey": "56c8d80832e37783f12c05db7c8849e2",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "CVIcmCaZQuDeBZ8MzAr5YdjwhCQYp4XnI-yT38tQYAs"
+    },
+    "sOWngARxbNCRah897T7CxgL5sksuDS7GGcEK31nDRfw": {
+      "fileSHA256": "fh3QPdTOkLZYBSVUzXRZ3xZxZxc4mlUvpMbVal-JM-Y",
+      "bundleKey": "e20945d7c929279ef7a6f1db184a4470",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "sOWngARxbNCRah897T7CxgL5sksuDS7GGcEK31nDRfw"
+    },
+    "XnOBVccehfKLW9rMBYUCc-VhyHZzTI1ycP3XlCspgcE": {
+      "fileSHA256": "-iq30lV4GbK_5QCeRoRO-nFwzxd753NdQ6oqwSlfHVQ",
+      "bundleKey": "b4eb097d35f44ed943676fd56f6bdc51",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "XnOBVccehfKLW9rMBYUCc-VhyHZzTI1ycP3XlCspgcE"
+    },
+    "DHrVvHO_E3UMRekAVSe2Zlq8s_atMSwFl9Atq2aTy8w": {
+      "fileSHA256": "YeirpaTpgf4iz3yOi82-oAR251xiw38Bv37jM2HWhCg",
+      "bundleKey": "6e435534bd35da5fef04168860a9b8fa",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "DHrVvHO_E3UMRekAVSe2Zlq8s_atMSwFl9Atq2aTy8w"
+    },
+    "iIxOYwe_3gl5flQPjaaNzvd8vR7QAtWGZOunEfTbUnk": {
+      "fileSHA256": "7xSfCL3S_wmk4shXNHa3sPP7sVtiOVSt5ZiZ5xdb7do",
+      "bundleKey": "4e85bc9ebe07e0340c9c4fc2f6c38908",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "iIxOYwe_3gl5flQPjaaNzvd8vR7QAtWGZOunEfTbUnk"
+    },
+    "9RTzReJBzM1jkB2aig97kyU19ec44u1kt9tmL_dQtIM": {
+      "fileSHA256": "m8TZ9emU53S9w--amofadJr19QuGFHPvfRzD1vgikmc",
+      "bundleKey": "871378c6eab492a3e689a9385dc45a12",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "9RTzReJBzM1jkB2aig97kyU19ec44u1kt9tmL_dQtIM"
+    },
+    "hebRPpDghURPdBWnNe7sOHYILoqFlyKrRBK2Y1mcJVo": {
+      "fileSHA256": "P1Ad2wXHCCm7tRz-nKn_9X854GBFfCV7PM8l33Z_CHA",
+      "bundleKey": "d2285965fe34b05465047401b8595dd0",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "hebRPpDghURPdBWnNe7sOHYILoqFlyKrRBK2Y1mcJVo"
+    },
+    "ZliFpHGjHwU9GxxH1wxIhsNm_XIz1_Tn1cw6sTxHQPY": {
+      "fileSHA256": "3Y7kA7vL9eWLd9ykrAPrr6E6KEo9h9jqnKSQQ1qG-kg",
+      "bundleKey": "1681f34aaca71b8dfb70756bca331eb2",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "storageKey": "ZliFpHGjHwU9GxxH1wxIhsNm_XIz1_Tn1cw6sTxHQPY"
+    },
+    "TglxEksp2ZolLHageeqUF_H0BFfUtG06fb6GRtW2T-Y": {
+      "fileSHA256": "O-D4ImvK7eAV-YkZiXSbq94swfVwrDhT4kqxvO-XOLg",
+      "bundleKey": "b2855d081a8f44485caba5fdee9dee9e",
+      "contentType": "image/png",
+      "fileExtension": ".png",
+      "storageKey": "TglxEksp2ZolLHageeqUF_H0BFfUtG06fb6GRtW2T-Y"
+    },
+    "8li2YyTGgPQeXrTuYt_ouxtu2bMmt7p4TN7fa1zfi6I": {
+      "fileSHA256": "U0H2PL3V7eSTxUxf-8MTkBYBwjHcnWxWczYVoQuYpCs",
+      "bundleKey": "ed2dda60d85f2ecd27d7b7bf1de90509",
+      "contentType": "application/javascript",
+      "fileExtension": ".hbc",
+      "storageKey": "8li2YyTGgPQeXrTuYt_ouxtu2bMmt7p4TN7fa1zfi6I"
+    },
+    "--cNwnlNUmAVotVevWM1O4Gh7e15Y-Go-gUd25LLdco": {
+      "fileSHA256": "yRvfGwBvmWTDX6eJ3p6oKXSn_dGkwHwm5OF610M7yUk",
+      "bundleKey": "922fe09132d43bd278e179f52513e0ef",
+      "contentType": "application/javascript",
+      "fileExtension": ".hbc",
+      "storageKey": "--cNwnlNUmAVotVevWM1O4Gh7e15Y-Go-gUd25LLdco"
+    }
+  },
+  "missingBefore": [],
+  "uploaded": true,
+  "updates": [
+    {
+      "id": "01a20578-3d47-7e5a-a10a-0ecdb4f2eaf3",
+      "group": "b61ce1ad-1b1d-4aef-b955-f0f12fafcc80",
+      "platform": "android",
+      "runtimeVersion": "1.0.0",
+      "createdAt": "2026-11-22T22:54:55.815Z",
+      "message": "Guideline 1.2 safety: Terms (EULA) agreement at sign-up, content filter, hide post + block member, report contact info (EN+AR)"
+    },
+    {
+      "id": "01a20578-3d47-7575-b5b9-e58bf3708e3f",
+      "group": "b61ce1ad-1b1d-4aef-b955-f0f12fafcc80",
+      "platform": "ios",
+      "runtimeVersion": "1.0.0",
+      "createdAt": "2026-11-22T22:54:55.815Z",
+      "message": "Guideline 1.2 safety: Terms (EULA) agreement at sign-up, content filter, hide post + block member, report contact info (EN+AR)"
+    }
+  ],
+  "channel": {
+    "id": "01a1ccf3-c1e9-798d-9a7a-84ce30f235e4",
+    "name": "production",
+    "branchMapping": "{\"data\":[{\"branchId\":\"01a1ccf3-b8d9-735e-967d-6ce3e7957ead\",\"branchMappingLogic\":\"true\"}],\"version\":0}",
+    "isPaused": false
+  }
+}
